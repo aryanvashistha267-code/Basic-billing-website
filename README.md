@@ -1,9 +1,6 @@
----
-
 **💼 Billing System**
 A simple web-based billing application that generates structured bills, supports multiple export formats (TXT, PDF, Excel), and allows easy record-keeping without any backend.
 
----
 
 ### **How it works**
 
